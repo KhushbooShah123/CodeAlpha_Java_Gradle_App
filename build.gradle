@@ -1,0 +1,34 @@
+plugins {
+    id 'java'
+    id 'application'
+}
+
+group = 'com.codealpha'
+version = '1.0.0'
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_17
+    targetCompatibility = JavaVersion.VERSION_17
+}
+
+application {
+    mainClass = 'com.codealpha.App'
+}
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    implementation 'com.google.code.gson:gson:2.10.1'
+}
+
+task printDevOpsInfo {
+    doLast {
+        println "=========================================="
+        println "   Build Automation Successful!"
+        println "   Artifact: ${archivesBaseName}-${version}.jar"
+        println "=========================================="
+    }
+}
+build.finalizedBy printDevOpsInfo

@@ -27,7 +27,7 @@ task printDevOpsInfo {
     doLast {
         println "=========================================="
         println "   Build Automation Successful!"
-        println "   Artifact: ${archivesBaseName}-${version}.jar"
+        println "   Artifact: ${project.name}-${version}.jar"
         println "=========================================="
     }
 }

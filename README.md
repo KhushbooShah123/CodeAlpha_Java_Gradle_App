@@ -73,7 +73,7 @@ This screenshot demonstrates a real-world DevOps troubleshooting scenario. The i
 
 After correcting the repository structure, subsequent pushes triggered the workflow successfully.
 
-![Pipeline History](screenshots/pipeline-history.png)
+![Pipeline History](screenshots/pipeline-history.jpeg)
 
 ### 2. Successful Build Logs
 
